@@ -107,6 +107,9 @@ const TRANSLATIONS = {
     'proj.3.title': 'Automated personal newsletter',
     'proj.3.description': 'Creation of an automated newsletter on various current topics. Weekly for now, it will soon become daily.',
     'proj.3.link': 'Read the newsletter →',
+    'proj.4.title': 'Free chess database',
+    'proj.4.description': 'Creation of a free chess database website, open to everyone.',
+    'proj.4.link': 'Visit the website →',
 
     'page.title.interests': 'Hobbies & Community Involvement | Lucas Perrin',
     'int.heading': 'Hobbies & Community Involvement',
@@ -235,6 +238,9 @@ const TRANSLATIONS = {
     'proj.3.title': 'Newsletter personnelle automatisée',
     'proj.3.description': "Création d'une newsletter automatisée sur différents sujets d'actualité. Hebdomadaire pour le moment, elle deviendra bientôt quotidienne.",
     'proj.3.link': 'Lire la newsletter →',
+    'proj.4.title': "Base de données d'échecs gratuite",
+    'proj.4.description': "Création d'un site de base de données d'échecs gratuit et ouvert à tous.",
+    'proj.4.link': 'Visiter le site →',
 
     'page.title.interests': 'Hobbies et engagement associatif | Lucas Perrin',
     'int.heading': 'Hobbies et engagement associatif',
